@@ -90,4 +90,4 @@ function renderDates(){$("dateList").innerHTML=data.dates.sort((a,b)=>a.date.loc
 $("saveQuick").onclick=()=>{data.quickNote=$("quickNote").value;persist();toast("Note saved")};$("saveAffirmation").onclick=()=>{data.affirmation=$("affirmation").value;persist();toast("Affirmation saved")};$("saveCare").onclick=()=>{data.mood=$("mood").value;data.careNote=$("careNote").value;persist();toast("Check-in saved")};
 function renderAll(){renderTasks();renderGoals();renderCare();renderBudget();renderShopping();renderCalendar();renderFitness();renderJournal();renderDates();$("quickNote").value=data.quickNote||"";$("affirmation").value=data.affirmation||"";$("mood").value=data.mood||"";$("careNote").value=data.careNote||"";$("budgetInput").value=data.budget??"";$("spentInput").value=data.spent??""}
 $("todayLabel").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});renderAll();
-</script></body></html>
+</script><script src="becoming_her_upgrade.js"></script></body></html>
